@@ -269,7 +269,7 @@ def desk_page():
     mem = psutil.virtual_memory()
     disk = psutil.disk_usage("/")
     now = datetime.now(ZoneInfo(SETTINGS["timezone"]))
-    text(d, (16, 8), "A pulse on your Mac.", 38)
+    text(d, (16, 8), "A pulse on your computer.", 38)
     d.line((16, 61, 384, 61), fill=B, width=2)
     for y, label, value in (
         (80, "CPU", cpu),
@@ -290,7 +290,7 @@ def desk_page():
         13,
         regular=True,
     )
-    footer(d, now.strftime("Mac snapshot · %d %b %H:%M"), 2)
+    footer(d, now.strftime("Computer snapshot · %d %b %H:%M"), 2)
     return im
 
 

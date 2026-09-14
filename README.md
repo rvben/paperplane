@@ -3,7 +3,7 @@
 **A little more present.** An e-paper desk companion for Zectrix NOTE4 and
 NOTE4C—with weather, a focus timer, voice memos and a small print studio.
 
-![Paperplane's browser studio showing a synthetic forecast on the NOTE4 firmware framebuffer, with front and side controls.](docs/images/paperplane.png)
+![Paperplane's browser studio showing a synthetic forecast on the NOTE4 firmware framebuffer, with front and side controls.](docs/images/paperplane.jpg)
 
 *Actual Paperplane firmware running in Esprite. The screenshot uses synthetic
 weather; it contains no personal location or device data.*
