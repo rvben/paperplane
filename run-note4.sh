@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PAPERPLANE_MODEL=NOTE4
+exec .venv/bin/python companion/server.py --http 8743 "$@"
