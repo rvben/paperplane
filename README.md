@@ -18,7 +18,7 @@ Open [**localhost:8745**](http://127.0.0.1:8745). The first run creates a Python
 installs pinned dependencies, downloads a pinned Esprite revision and builds
 the simulator. Later runs reuse that build.
 
-Requires **Python 3.10+**, **CMake 3.20+**, **Git** and a **C++17 compiler** on
+Requires **Python 3.11+**, **CMake 3.20+**, **Git** and a **C++17 compiler** on
 macOS or Linux. No ESP-IDF installation, USB device, account or API key is
 needed for the simulator. On macOS, install the command line developer tools;
 on Linux, install your distribution's compiler, CMake and Python venv packages.
