@@ -4,3 +4,8 @@ strict = true
 
 [automation]
 security_remediation = true
+
+[audit]
+ignore-advisories = [
+  { id = "GHSA-rr9w-vmjp-9cg9", reason = "ImageMath integer divide and modulo only; Paperplane does not use ImageMath, and no Pillow release fixes it yet", expires = "2027-03-31" },
+]
