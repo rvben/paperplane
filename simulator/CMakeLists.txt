@@ -9,6 +9,16 @@ set(ESPRITE_SOURCE_DIR "" CACHE PATH "Optional local Esprite checkout")
 if(ESPRITE_SOURCE_DIR)
   FetchContent_Declare(esprite SOURCE_DIR "${ESPRITE_SOURCE_DIR}")
 else()
+  # FetchContent honors the first declaration. Supply the pinned simulator's
+  # LVGL 9.5.0 as a verified archive and leave local overrides alone.
+  if(POLICY CMP0135)
+      cmake_policy(SET CMP0135 NEW)
+  endif()
+  FetchContent_Declare(lvgl
+      URL https://codeload.github.com/lvgl/lvgl/tar.gz/85aa60d18b3d5e5588d7b247abf90198f07c8a63
+      URL_HASH SHA256=b32747cf6568d86a5cb9d30f53970bec1c7a322cb624c4158d4b0e348324146b
+      DOWNLOAD_DIR "${CMAKE_BINARY_DIR}/downloads"
+      DOWNLOAD_NAME lvgl-9.5.0.tar.gz)
   FetchContent_Declare(esprite
     GIT_REPOSITORY https://github.com/rvben/esprite.git
     GIT_TAG f033c904fdde5479995b26d4e72a9984fc59fbbd)
